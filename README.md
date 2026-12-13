@@ -57,7 +57,6 @@
 
 ---
 
-<h3>⚡ Code • Learn • Build • Repeat</h3>
 
 </div>
 
