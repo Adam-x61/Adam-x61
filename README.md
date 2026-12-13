@@ -6,17 +6,6 @@
 
 ---
 
-### 👨‍💻 About Me
-
-- 🌍 Based in Virginia, USA
-- 💻 Passionate about Programming & Technology
-- 🐧 Exploring Linux, Kali Linux & Ubuntu
-- 🔐 Interested in Cybersecurity
-- 🔌 Working with Arduino, ESP32 & Raspberry Pi
-- 🚀 Always learning and building new projects
-
----
-
 ### 🌐 Let's Connect
 
 <p align="left">
