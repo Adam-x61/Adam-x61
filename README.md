@@ -1,73 +1,62 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="270" alt="Cat wearing glasses and dancing" />
+<h2>Hi 👋, I'm Adam Arkadan</h2>
+
+<h3>💻 Developer | Tech Enthusiast | Linux Explorer</h3>
+
+---
+
+### 👨‍💻 About Me
+
+- 🌍 Based in Virginia, USA
+- 💻 Passionate about Programming & Technology
+- 🐧 Exploring Linux, Kali Linux & Ubuntu
+- 🔐 Interested in Cybersecurity
+- 🔌 Working with Arduino, ESP32 & Raspberry Pi
+- 🚀 Always learning and building new projects
+
+---
+
+### 🌐 Let's Connect
+
+<p align="left">
+<a href="https://github.com/adam12132">
+<img src="https://skillicons.dev/icons?i=github" width="42"/>
+</a>
+<a href="https://www.instagram.com/adam_ark15">
+<img src="https://skillicons.dev/icons?i=instagram" width="42"/>
+</a>
+<a href="https://www.tiktok.com/@adamx16.1">
+<img src="https://cdn.simpleicons.org/tiktok/000000" width="42"/>
+</a>
+<a href="https://t.me/+12272411328">
+<img src="https://skillicons.dev/icons?i=telegram" width="42"/>
+</a>
+<a href="https://x.com/15fo5">
+<img src="https://skillicons.dev/icons?i=twitter" width="42"/>
+</a>
+<a href="mailto:adamarkadan994@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="42"/>
+</a>
 </p>
 
-# 👋 Hi, I'm Adam Arkadan
+---
 
-🚀 Aspiring Developer | Tech Enthusiast  
-📱 Building projects using my phone & laptop  
-🌍 Based in Lebanon & US  
+### 🛠️ Languages and Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,arduino,raspberrypi,linux,ubuntu,kali,git,github,vscode,flask,sqlite,windows,docker,bash" />
+</p>
 
 ---
 
-## 💡 About Me
-I'm a motivated beginner developer who enjoys learning new technologies and building simple but meaningful projects.  
-I believe consistency and practice are the key to mastering programming.
+### ⚡ Technologies I'm Exploring
 
-I’m also interested in Cyber Security and want to expand my knowledge in digital safety, security concepts, and ethical hacking fundamentals.
-
----
-
-## 🛠 Tech Stack (Learning & Using)
-- HTML5  
-- CSS3  
-- JavaScript  
-- Git & GitHub  
-- Cyber Security  
-- Basics of Programming Logic  
+<p align="left">
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,arduino,raspberrypi,python" />
+</p>
 
 ---
 
-## 🎯 Current Goals
-- Improve my coding skills every day  
-- Learn more about Cyber Security  
-- Build real-world beginner projects  
-- Create a strong GitHub portfolio  
-- Learn more about web development & technology  
+<h3>⚡ Code • Learn • Build • Repeat</h3>
 
----
-
-## 📂 Projects
-You’ll find beginner-friendly projects, experiments, and learning repositories on my profile.
-
----
-
-## 🔐 Interests
-- Web Development
-- Cyber Security
-- Programming Practice
-- Learning new technologies
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/adam12132" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/github/181717" width="52" height="52" alt="GitHub" title="GitHub"
-      style="border-radius:50%; background:#fff; padding:12px; margin:0 8px; box-shadow:0 2px 8px rgba(0,0,0,0.12);" />
-  </a>
-
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adamarkadan994@gmail.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/gmail/D14836" width="52" height="52" alt="Gmail" title="Gmail"
-      style="border-radius:50%; background:#fff; padding:12px; margin:0 8px; box-shadow:0 2px 8px rgba(0,0,0,0.12);" />
-  </a>
-
-  <a href="https://instagram.com/adam_ark15" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="52" height="52" alt="Instagram" title="Instagram"
-      style="border-radius:50%; background:#fff; padding:12px; margin:0 8px; box-shadow:0 2px 8px rgba(0,0,0,0.12);" />
-  </a>
 </div>
 
-
-⭐ Feel free to explore my repositories and follow my journey!
