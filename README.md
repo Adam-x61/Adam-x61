@@ -17,9 +17,6 @@
 <a href="https://www.instagram.com/adam_ark15">
 <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
 </a>
-<a href="https://www.tiktok.com/@adamx16.1">
-<img src="https://cdn.simpleicons.org/tiktok/000000" width="45"/>
-</a>
 <a href="https://t.me/+12272411328">
 <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45"/>
 </a>
